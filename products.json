@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Galaxy S23",
+    "image": "https://picsum.photos/seed/s23/300",
+    "description": "Samsung flagship."
+  },
+  {
+    "title": "iPhone 14",
+    "image": "https://picsum.photos/seed/ip14/300",
+    "description": "Apple device."
+  },
+  {
+    "title": "iPad Pro",
+    "image": "https://picsum.photos/seed/ipad/300",
+    "description": "Powerful tablet."
+  },
+  {
+    "title": "ThinkPad X1",
+    "image": "https://picsum.photos/seed/tpx1/300",
+    "description": "Business laptop."
+  },
+  {
+    "title": "Wireless Earbuds",
+    "image": "https://picsum.photos/seed/ear1/300",
+    "description": "Noise cancelling."
+  }
+]
